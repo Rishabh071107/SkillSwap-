@@ -1,0 +1,14 @@
+{
+  "name": "skillbridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SkillBridge — Odoo Hackathon Problem Statement 1: Skill Swap Platform",
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "build:client": "npm --prefix client run build",
+    "start:server": "npm --prefix server start",
+    "prisma:generate": "npm --prefix server run prisma:generate",
+    "prisma:validate": "npm --prefix server run prisma:validate"
+  }
+}
