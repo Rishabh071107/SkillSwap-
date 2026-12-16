@@ -6,15 +6,18 @@ import { mySkillsRouter, skillsCatalogRouter } from './skills/skills.routes.js';
 
 const router = Router();
 
-router.get('/health', (_req, res) => {
+const healthResponse = (_req, res) => {
   res.status(200).json({
     success: true,
     message: 'SkillBridge API is running',
   });
-});
+};
+
+router.get('/health', healthResponse);
 
 const v1Router = Router();
 
+v1Router.get('/health', healthResponse);
 v1Router.use('/auth', authRouter);
 v1Router.use('/profiles/me/skills', mySkillsRouter);
 v1Router.use('/profiles', profilesRouter);

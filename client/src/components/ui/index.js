@@ -1,7 +1,14 @@
+export { Avatar } from './Avatar.jsx';
 export { Badge } from './Badge.jsx';
 export { Button } from './Button.jsx';
 export { Card, CardBody, CardFooter, CardHeader } from './Card.jsx';
 export { Dialog } from './Dialog.jsx';
+export { ErrorBoundary } from './ErrorBoundary.jsx';
 export { Input } from './Input.jsx';
+export { Select } from './Select.jsx';
 export { Spinner } from './Spinner.jsx';
+export { EmptyState, ErrorState } from './StateBoxes.jsx';
+export { StatusBadge } from './StatusBadge.jsx';
+export { Table } from './Table.jsx';
+export { Textarea } from './Textarea.jsx';
 export { ToastProvider, useToast } from './Toast.jsx';
